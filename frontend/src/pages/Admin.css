@@ -1,0 +1,127 @@
+.admin-page {
+  padding: var(--spacing-3xl) 0;
+}
+
+.admin-form-container {
+  max-width: 600px;
+  background-color: var(--bg-card);
+  padding: var(--spacing-2xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-color);
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.input-label {
+  color: var(--text-muted);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.input-field {
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-secondary);
+  color: var(--text-main);
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  width: 100%;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: var(--primary-gold);
+}
+
+.file-input {
+  padding: 0.5rem;
+}
+
+.status-message {
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 1rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+.status-message.success {
+  background-color: rgba(46, 139, 87, 0.2);
+  color: #4CAF50;
+  border: 1px solid #4CAF50;
+}
+
+.status-message.error {
+  background-color: rgba(198, 40, 40, 0.2);
+  color: #ef5350;
+  border: 1px solid #ef5350;
+}
+
+/* Table Styles */
+.admin-products-list {
+  margin-top: 2rem;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.admin-table th, .admin-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+[dir="rtl"] .admin-table th, [dir="rtl"] .admin-table td {
+  text-align: right;
+}
+
+.admin-table th {
+  background-color: var(--bg-secondary);
+  color: var(--primary-gold);
+  font-weight: 600;
+}
+
+.admin-table tr:last-child td {
+  border-bottom: none;
+}
+
+.action-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  color: var(--text-muted);
+}
+
+.action-btn:hover {
+  background-color: var(--bg-secondary);
+}
+
+.edit-btn:hover { color: var(--primary-gold); }
+.save-btn:hover { color: #4CAF50; }
+.cancel-btn:hover { color: #ef5350; }

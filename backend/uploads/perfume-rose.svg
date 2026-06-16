@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 500">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a12;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#2a0e1f;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="bottle5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B1A4A;stop-opacity:1"/>
+      <stop offset="50%" style="stop-color:#D4567A;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#5C0E2E;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="glass5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.2"/>
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="500" fill="url(#bg5)" rx="15"/>
+  <!-- Rose petal decorations -->
+  <circle cx="50" cy="80" r="20" fill="#D4567A" opacity="0.1"/>
+  <circle cx="250" cy="120" r="15" fill="#D4567A" opacity="0.08"/>
+  <!-- Spray -->
+  <rect x="135" y="50" width="30" height="5" rx="2" fill="#D4567A" opacity="0.6"/>
+  <rect x="142" y="30" width="16" height="24" rx="3" fill="#D4567A" opacity="0.4"/>
+  <rect x="125" y="55" width="50" height="15" rx="3" fill="#D4567A" opacity="0.5"/>
+  <rect x="130" y="55" width="40" height="10" rx="3" fill="#5C0E2E"/>
+  <!-- Curved feminine bottle -->
+  <path d="M85,70 L75,100 L70,200 L70,350 Q70,380 100,380 L200,380 Q230,380 230,350 L230,200 L225,100 L215,70 Z" fill="url(#bottle5)"/>
+  <path d="M85,70 L75,100 L70,200 L70,350 Q70,380 100,380 L150,380 L150,70 Z" fill="url(#glass5)"/>
+  <!-- Rose liquid -->
+  <path d="M82,160 L218,160 L218,370 Q218,375 210,375 L90,375 Q82,375 82,370 Z" fill="#D4567A" opacity="0.35"/>
+  <!-- Label -->
+  <ellipse cx="150" cy="245" rx="50" ry="55" fill="#1a0a12" opacity="0.7" stroke="#D4567A" stroke-width="0.5"/>
+  <text x="150" y="238" text-anchor="middle" fill="#D4567A" font-family="serif" font-size="12" font-weight="bold">VELVET</text>
+  <text x="150" y="258" text-anchor="middle" fill="#D4567A" font-family="serif" font-size="14" font-weight="bold">ROSE</text>
+  <text x="150" y="280" text-anchor="middle" fill="#F3E5AB" font-family="serif" font-size="8">EAU DE PARFUM</text>
+</svg>

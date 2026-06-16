@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 500">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0808;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#2a0e0e;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="bottle2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1"/>
+      <stop offset="50%" style="stop-color:#CD853F;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#5C2E0A;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="glass2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.2"/>
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="500" fill="url(#bg2)" rx="15"/>
+  <!-- Flask shape -->
+  <rect x="130" y="45" width="40" height="6" rx="2" fill="#CD853F" opacity="0.6"/>
+  <rect x="140" y="25" width="20" height="24" rx="3" fill="#CD853F" opacity="0.4"/>
+  <rect x="120" y="51" width="60" height="18" rx="4" fill="#CD853F" opacity="0.5"/>
+  <rect x="125" y="51" width="50" height="12" rx="4" fill="#5C2E0A"/>
+  <!-- Flask body - curved -->
+  <path d="M80,70 Q70,70 70,100 L70,350 Q70,380 100,380 L200,380 Q230,380 230,350 L230,100 Q230,70 220,70 Z" fill="url(#bottle2)"/>
+  <path d="M80,70 Q70,70 70,100 L70,350 Q70,380 100,380 L150,380 L150,70 Z" fill="url(#glass2)"/>
+  <!-- Amber liquid -->
+  <path d="M82,160 L218,160 L218,370 Q218,375 210,375 L90,375 Q82,375 82,370 Z" fill="#CD853F" opacity="0.4"/>
+  <!-- Label -->
+  <ellipse cx="150" cy="250" rx="55" ry="65" fill="#1a0808" opacity="0.7"/>
+  <text x="150" y="242" text-anchor="middle" fill="#CD853F" font-family="serif" font-size="12" font-weight="bold">ROYAL</text>
+  <text x="150" y="262" text-anchor="middle" fill="#CD853F" font-family="serif" font-size="14" font-weight="bold">AMBER</text>
+  <text x="150" y="285" text-anchor="middle" fill="#F3E5AB" font-family="serif" font-size="8">EAU DE PARFUM</text>
+</svg>

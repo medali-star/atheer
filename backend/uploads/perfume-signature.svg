@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 500">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#050505;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#111111;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="bottle6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a2a2a;stop-opacity:1"/>
+      <stop offset="50%" style="stop-color:#4a4a4a;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="glass6" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#D4AF37;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4AF37;stop-opacity:1"/>
+      <stop offset="50%" style="stop-color:#F3E5AB;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#B8960C;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="500" fill="url(#bg6)" rx="15"/>
+  <!-- Diamond accents -->
+  <polygon points="150,25 160,40 150,55 140,40" fill="#D4AF37" opacity="0.3"/>
+  <polygon points="150,450 160,465 150,480 140,465" fill="#D4AF37" opacity="0.3"/>
+  <!-- Premium atomizer -->
+  <rect x="134" y="55" width="32" height="4" rx="2" fill="#D4AF37" opacity="0.8"/>
+  <rect x="140" y="35" width="20" height="24" rx="4" fill="#D4AF37" opacity="0.6"/>
+  <rect x="120" y="59" width="60" height="12" rx="3" fill="#D4AF37" opacity="0.7"/>
+  <rect x="125" y="59" width="50" height="8" rx="2" fill="#B8960C"/>
+  <!-- Sleek rectangular bottle -->
+  <rect x="75" y="71" width="150" height="320" rx="8" fill="url(#bottle6)"/>
+  <rect x="75" y="71" width="50" height="320" rx="8" fill="url(#glass6)"/>
+  <!-- Gold side stripe -->
+  <rect x="75" y="71" width="3" height="320" rx="1.5" fill="#D4AF37" opacity="0.5"/>
+  <rect x="222" y="71" width="3" height="320" rx="1.5" fill="#D4AF37" opacity="0.5"/>
+  <!-- Signature liquid -->
+  <rect x="87" y="170" width="126" height="210" rx="4" fill="#1a1a1a" opacity="0.5"/>
+  <!-- Premium label -->
+  <rect x="105" y="230" width="90" height="90" rx="4" fill="#050505" opacity="0.8" stroke="#D4AF37" stroke-width="1"/>
+  <text x="150" y="265" text-anchor="middle" fill="#D4AF37" font-family="serif" font-size="11" font-weight="bold">SIGNATURE</text>
+  <text x="150" y="288" text-anchor="middle" fill="#F3E5AB" font-family="serif" font-size="13" font-weight="bold">No 1</text>
+  <text x="150" y="305" text-anchor="middle" fill="#D4AF37" font-family="serif" font-size="7">EAU DE PARFUM</text>
+</svg>
