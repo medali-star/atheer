@@ -1,0 +1,48 @@
+CREATE DATABASE IF NOT EXISTS atheer;
+USE atheer;
+
+CREATE TABLE IF NOT EXISTS products (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  nameAr VARCHAR(255) NOT NULL,
+  price DECIMAL(10,2) NOT NULL,
+  image VARCHAR(500) DEFAULT NULL,
+  rating DECIMAL(2,1) DEFAULT 5.0,
+  reviews INT DEFAULT 0,
+  category VARCHAR(100) DEFAULT '',
+  categoryAr VARCHAR(100) DEFAULT ''
+);
+
+CREATE TABLE IF NOT EXISTS collections (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  nameAr VARCHAR(255) NOT NULL,
+  description TEXT,
+  descriptionAr TEXT,
+  originalPrice DECIMAL(10,2) DEFAULT 0,
+  collectionPrice DECIMAL(10,2) DEFAULT 0,
+  discount INT DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS collection_products (
+  collectionId INT NOT NULL,
+  productId INT NOT NULL,
+  PRIMARY KEY (collectionId, productId),
+  FOREIGN KEY (collectionId) REFERENCES collections(id) ON DELETE CASCADE,
+  FOREIGN KEY (productId) REFERENCES products(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS orders (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  items JSON NOT NULL,
+  whatsapp VARCHAR(50) NOT NULL,
+  total DECIMAL(10,2) DEFAULT 0,
+  status VARCHAR(50) DEFAULT 'new',
+  createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS admins (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  username VARCHAR(100) NOT NULL UNIQUE,
+  password VARCHAR(255) NOT NULL
+);
